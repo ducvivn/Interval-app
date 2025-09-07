@@ -1,0 +1,14 @@
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\bin\Debug\net9.0\Interval-app.exe
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\bin\Debug\net9.0\Interval-app.deps.json
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\bin\Debug\net9.0\Interval-app.runtimeconfig.json
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\bin\Debug\net9.0\Interval-app.dll
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\bin\Debug\net9.0\Interval-app.pdb
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.AssemblyInfoInputs.cache
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.AssemblyInfo.cs
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.csproj.CoreCompileInputs.cache
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.dll
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\refint\Interval-app.dll
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.pdb
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.genruntimeconfig.cache
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\ref\Interval-app.dll
