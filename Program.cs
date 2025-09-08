@@ -28,8 +28,6 @@ class Program
                 NedTeller(hvileTid);
             }
         }
-
-
     }
 
     static void NedTeller(int sekunder)
@@ -40,4 +38,5 @@ class Program
             Thread.Sleep(1000);
         }
     }  
+    
 }
