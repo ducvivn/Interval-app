@@ -12,3 +12,4 @@ C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\refi
 C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.pdb
 C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.genruntimeconfig.cache
 C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\ref\Interval-app.dll
+C:\Users\duc-v\OneDrive\Skrivebord\Prosjekter\Interval-app\obj\Debug\net9.0\Interval-app.sourcelink.json

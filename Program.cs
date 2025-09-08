@@ -19,12 +19,17 @@ class Program
 
         for (int i = 1; i <= runder; i++)
         {
-            Console.WriteLine("");
+            Console.WriteLine("Start");
             NedTeller(aktivTid);
 
-
-            
+            if (i < runder)
+            {
+                Console.WriteLine("Hvile");
+                NedTeller(hvileTid);
+            }
         }
+
+
     }
 
     static void NedTeller(int sekunder)
