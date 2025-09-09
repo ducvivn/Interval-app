@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Interval-app")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4fb78cc5a6d7d9b3b1708cc6778abeca11b3cc0c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a154c601cb2dfbce1fcdb68b3da4640b79e4f93")]
 [assembly: System.Reflection.AssemblyProductAttribute("Interval-app")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Interval-app")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
